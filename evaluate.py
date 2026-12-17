@@ -15,7 +15,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cvkit import hstack, label, save_gif, write_results  # noqa: E402
 from stitch import (align, blend_feather, blend_multiband, blend_none, left_to_right,  # noqa: E402
                     warp_all)

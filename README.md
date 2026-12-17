@@ -1,6 +1,6 @@
 # 03 · Landmark & Campus Panorama Stitcher
 
-[← all projects](../README.md)
+[← full portfolio](https://github.com/vanoxide/document-scanner)
 
 Stitches **any number** of overlapping photos, given **in any order**, into one seamless panorama. It
 works out by itself which photos overlap and how they line up left to right, then hides the exposure
@@ -58,7 +58,9 @@ step raises it, and over-blurring or ghosting lowers it, so both count as errors
 ## How to run
 
 ```bash
-cd 03-panorama-stitcher
+git clone https://github.com/vanoxide/cv-panorama-stitcher
+cd cv-panorama-stitcher
+pip install -r requirements.txt
 python evaluate.py                                    # benchmark + regenerates docs/ and results/
 python stitch.py --images my_photos/ --out panorama.jpg  # your own photos, any order
 ```
